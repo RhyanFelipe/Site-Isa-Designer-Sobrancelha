@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isabela Giovana | Design de Sobrancelhas</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="hero">
+
+        <div class="overlay"></div>
+
+        <nav class="navbar">
+            <img src="imagens/logo.jpg" alt="Logo Isabela Giovana" class="logo">
+
+            <div class="nav-info">
+                <h1>Isabela Giovana</h1>
+                <p>Design de Sobrancelhas</p>
+            </div>
+        </nav>
+
+        <section class="hero-content">
+
+            <span class="tag">Realce do seu olhar</span>
+
+            <h2>A arte do olhar perfeito começa aqui.</h2>
+
+            <p>
+                Atendimento personalizado para valorizar sua beleza natural
+                com cuidado, delicadeza e precisão.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#agendamento" class="btn primary">
+                    <i class="fa-regular fa-calendar"></i>
+                    Agendar Horário
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Rua+René+Camargo+de+Azambuja+297+Sala+3+Apucarana+PR"
+                    target="_blank"
+                    class="btn secondary">
+
+                    <i class="fa-regular fa-map"></i>
+                    Como chegar
+                </a>
+            </div>
+
+        </section>
+
+    </header>
+
+    <main>
+
+        <section class="section intro">
+
+            <span class="section-label">✨ Mais do que sobrancelhas</span>
+
+            <h2>Cuidado, autoestima e beleza em cada detalhe</h2>
+
+            <div class="benefits">
+
+                <div class="benefit-card">
+                    <i class="fa-regular fa-heart"></i>
+                    <h3>Atendimento cuidadoso</h3>
+                    <p>Cada atendimento é feito pensando no formato do seu rosto e na sua beleza natural.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <i class="fa-regular fa-gem"></i>
+                    <h3>Resultado natural</h3>
+                    <p>Sobrancelhas definidas, harmônicas e elegantes, sem perder a delicadeza.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <i class="fa-regular fa-clock"></i>
+                    <h3>Agendamento fácil</h3>
+                    <p>Escolha o serviço, o dia e o horário desejado pelo próprio site.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section services">
+
+            <span class="section-label">Meus serviços</span>
+
+            <h2>Cuidado e precisão para realçar você</h2>
+
+            <div class="service-grid">
+
+                <button class="service-card" onclick="openModal('design')">
+                    <i class="fa-regular fa-eye"></i>
+                    <h3>Design Simples</h3>
+                    <p>R$ 35</p>
+                </button>
+
+                <button class="service-card" onclick="openModal('henna')">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <h3>Design com Henna</h3>
+                    <p>R$ 45</p>
+                </button>
+
+                <button class="service-card" onclick="openModal('brow')">
+                    <i class="fa-regular fa-star"></i>
+                    <h3>Brow Lamination</h3>
+                    <p>R$ 95</p>
+                </button>
+
+                <button class="service-card" onclick="openModal('buco')">
+                    <i class="fa-regular fa-face-smile"></i>
+                    <h3>Buço</h3>
+                    <p>R$ 5</p>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="section promo">
+
+            <div class="promo-card" onclick="openModal('promocao')">
+                <i class="fa-regular fa-gift"></i>
+
+                <div>
+                    <h3>Promoções e sorteios</h3>
+                    <p>Acompanhe novidades, descontos e campanhas especiais pelo Instagram.</p>
+                </div>
+            </div>
+
+            <div class="promo-card" onclick="openModal('fidelidade')">
+                <i class="fa-regular fa-circle-check"></i>
+
+                <div>
+                    <h3>Programa fidelidade</h3>
+                    <p>
+                        Em breve: benefícios exclusivos para clientes que acompanham
+                        e confiam no nosso trabalho.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section booking" id="agendamento">
+
+            <div class="booking-text">
+                <span class="section-label">Agende seu horário</span>
+
+                <h2>Rápido, fácil e prático</h2>
+
+                <p>
+                    Preencha seus dados e solicite um horário.
+                    Ao enviar, você será direcionada para o WhatsApp da Isabela.
+                </p>
+
+                <div class="steps">
+                    <div>
+                        <i class="fa-regular fa-calendar"></i>
+                        <span>Escolha o dia</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-regular fa-clock"></i>
+                        <span>Escolha o horário</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>Confirme pelo WhatsApp</span>
+                    </div>
+                </div>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+
+                <input type="text" id="nome" placeholder="Seu nome" required>
+
+                <input type="tel" id="whatsapp" placeholder="Seu WhatsApp" required>
+
+                <select id="servico" required>
+                    <option value="">Serviço desejado</option>
+                    <option value="Design Simples - R$ 35">Design Simples - R$ 35</option>
+                    <option value="Design com Henna - R$ 45">Design com Henna - R$ 45</option>
+                    <option value="Brow Lamination - R$ 95">Brow Lamination - R$ 95</option>
+                    <option value="Buço - R$ 5">Buço - R$ 5</option>
+                </select>
+
+                <input type="date" id="data" required>
+
+                <input type="time" id="horario" required>
+
+                <textarea id="observacao" placeholder="Observação opcional"></textarea>
+
+                <button type="submit" class="btn primary full">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    Solicitar Horário
+                </button>
+
+                <small>
+                    Seus dados serão enviados apenas para confirmação do atendimento.
+                </small>
+
+            </form>
+
+        </section>
+
+        <section class="section contact">
+
+            <h2>Contato e localização</h2>
+
+            <div class="contact-grid">
+
+                <a href="https://wa.me/5543998407397" target="_blank" class="contact-card">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>(43) 99840-7397</span>
+                </a>
+
+                <a href="https://instagram.com/_isabelagdesign" target="_blank" class="contact-card">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>@_isabelagdesign</span>
+                </a>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Rua+René+Camargo+de+Azambuja+297+Sala+3+Apucarana+PR"
+                    target="_blank"
+                    class="contact-card">
+
+                    <i class="fa-regular fa-map"></i>
+                    <span>Localização</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <img src="imagens/logo.jpg" alt="Logo Isabela Giovana">
+        <p>Isabela Giovana | Design de Sobrancelhas</p>
+        <span>Apucarana - PR</span>
+    </footer>
+
+    <a href="https://wa.me/5543998407397" target="_blank" class="whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <div class="modal" id="modal">
+
+        <div class="cloud">
+
+            <button class="close" onclick="closeModal()">✕</button>
+
+            <div class="modal-icon" id="modalIcon"></div>
+
+            <h2 id="modalTitle"></h2>
+
+            <div id="modalContent"></div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
